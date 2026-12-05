@@ -49,6 +49,11 @@
       "name": "creel",
       "source": "./plugins/creel",
       "description": "The agent asks you for a secret by name in a masked popup in your tmux pane; the value goes into the project's .env file and never enters the conversation. Bundles creel's one tool, creel_request, and no mod: creel has no page."
+    },
+    {
+      "name": "kempt",
+      "source": "./plugins/kempt",
+      "description": "Keep this machine matching its layers, packages and files from kempt's page, and ask an agent about a failed step, a Doctor finding or a lint error there. Bundles kempt's tools and the mod that delivers your asks into this session; what the agent proposes waits for your press."
     }
   ]
 }

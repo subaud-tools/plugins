@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kempt": {
+      "command": "kempt",
+      "args": [
+        "channel"
+      ]
+    }
+  }
+}
