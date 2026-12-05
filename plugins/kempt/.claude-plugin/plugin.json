@@ -1,0 +1,19 @@
+{
+  "name": "kempt",
+  "displayName": "kempt",
+  "description": "Keep this machine matching its layers from kempt's page; when you ask an agent about a failed step, a Doctor finding or a lint error, it lands in the session.",
+  "author": {
+    "name": "Court Schuett",
+    "url": "https://kempt.tools"
+  },
+  "homepage": "https://kempt.tools",
+  "repository": "https://github.com/subaud-tools/plugins",
+  "license": "MIT",
+  "keywords": [
+    "dotfiles",
+    "setup",
+    "layers",
+    "packages"
+  ],
+  "mcpServers": "./.mcp.json"
+}

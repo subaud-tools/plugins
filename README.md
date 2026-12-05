@@ -20,6 +20,7 @@ your `PATH` does nothing.
 | `imprint` | npm publishing, trusted publishers and deprecation, one step at a time. | [tackle.tools](https://tackle.tools) |
 | `sift` | Audit agent instruction files; your decisions from sift's review page land in the session. | [tackle.tools](https://tackle.tools) |
 | `muda` | Find where delivery pipelines waste time; your answers from muda's page land in the session. | [muda.tools](https://muda.tools) |
+| `kempt` | Keep this machine matching its layers from kempt's page; your asks about a failed step, a Doctor finding or a lint error land in the session. | [kempt.tools](https://kempt.tools) |
 | `creel` | The agent asks you for a secret in a masked popup; the value goes into the project's `.env` without entering the conversation. A tool only, with no mod: creel has no page. | [tackle.tools](https://tackle.tools) |
 
 ## Add the marketplace
