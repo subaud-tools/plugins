@@ -23,6 +23,8 @@ your `PATH` does nothing.
 | `kempt` | Keep this machine matching its layers from kempt's page; your asks about a failed step, a Doctor finding or a lint error land in the session. | [kempt.tools](https://kempt.tools) |
 | `creel` | The agent asks you for a secret in a masked popup; the value goes into the project's `.env` without entering the conversation. A tool only, with no mod: creel has no page. | [tackle.tools](https://tackle.tools) |
 
+With [Kempt](https://kempt.tools) you don't need this marketplace: each tool's own release carries its plugin, with the tool's skills in it, and Kempt puts it in Claude Code and turns off the copy from here. These plugins are for installing a tool without Kempt.
+
 ## Add the marketplace
 
 In Claude Code:
