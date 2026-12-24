@@ -23,6 +23,8 @@ your `PATH` does nothing.
 | `kempt` | Keep this machine matching its layers from kempt's page; your asks about a failed step, a Doctor finding or a lint error land in the session. | [kempt.tools](https://kempt.tools) |
 | `creel` | The agent asks you for a secret in a masked popup; the value goes into the project's `.env` without entering the conversation. A tool only, with no mod: creel has no page. | [tackle.tools](https://tackle.tools) |
 
+With [Kempt](https://kempt.tools) you don't need this marketplace: each tool's own release carries its plugin, with the tool's skills in it, and Kempt puts it in Claude Code and turns off the copy from here. These plugins are for installing a tool without Kempt.
+
 ## Add the marketplace
 
 In Claude Code:
@@ -40,8 +42,8 @@ Every plugin's manifest, `.mcp.json` and mod are rendered by
 [tools-common](https://github.com/subaud-tools/tools-common)'s `claudeplugin`
 package, not written by hand. No plugin carries a skill: a tool's skill is
 embedded in its binary and installed with `<tool> skills install` (galley's
-`reviewing-a-document`, diazo's `diazo`). `plugins_test.go` holds each plugin's spec and
-fails when a committed plugin differs from the render; regenerate with
+`reviewing-a-document`, diazo's `diazo`). tools-common holds each plugin's spec, and
+`plugins_test.go` fails when a committed plugin differs from the render; regenerate with
 `CLAUDEPLUGIN_UPDATE=1 go test ./...`. `just verify` runs that test and
 Claude Code's own `claude plugin validate` on the marketplace and every
 plugin, exactly as CI does.
