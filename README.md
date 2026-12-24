@@ -42,8 +42,8 @@ Every plugin's manifest, `.mcp.json` and mod are rendered by
 [tools-common](https://github.com/subaud-tools/tools-common)'s `claudeplugin`
 package, not written by hand. No plugin carries a skill: a tool's skill is
 embedded in its binary and installed with `<tool> skills install` (galley's
-`reviewing-a-document`, diazo's `diazo`). `plugins_test.go` holds each plugin's spec and
-fails when a committed plugin differs from the render; regenerate with
+`reviewing-a-document`, diazo's `diazo`). tools-common holds each plugin's spec, and
+`plugins_test.go` fails when a committed plugin differs from the render; regenerate with
 `CLAUDEPLUGIN_UPDATE=1 go test ./...`. `just verify` runs that test and
 Claude Code's own `claude plugin validate` on the marketplace and every
 plugin, exactly as CI does.
